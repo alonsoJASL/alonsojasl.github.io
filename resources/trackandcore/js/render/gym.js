@@ -52,11 +52,15 @@ function renderSession({ session, details, weekTemplate, root }) {
   </section>`;
 }
 
-function renderLoads({ gym, weeks }) {
+function renderLoads({ gym, weeks, baseBuild }) {
   const sessions = Object.keys(gym.sessions);
-  const rows = [...weeksByLoad(weeks)].map(([load, numbers]) => `<tr>
-      <th scope="row">${formatWeeks(numbers)}</th>
-      ${sessions.map((session) => `<td>${escapeHtml(gym.loads[load][session])}</td>`).join("")}</tr>`).join("");
+  const row = ({ name, load }) => `<tr>
+      <th scope="row">${name}</th>
+      ${sessions.map((session) => `<td>${escapeHtml(gym.loads[load][session])}</td>`).join("")}</tr>`;
+  const rows = [
+    row({ name: "Base build", load: baseBuild.gym }),
+    ...[...weeksByLoad(weeks)].map(([load, numbers]) => row({ name: formatWeeks(numbers), load })),
+  ].join("");
   return `<table class="loads"><thead><tr><th scope="col">Weeks</th>
     ${sessions.map((session) => `<th scope="col">${escapeHtml(session)}</th>`).join("")}</tr></thead>
     <tbody>${rows}</tbody></table>`;
@@ -64,13 +68,14 @@ function renderLoads({ gym, weeks }) {
 
 /**
  * @param {{ gym: import("../contracts.js").GymPlan, weeks: import("../contracts.js").WeekRow[],
- *           weekTemplate: import("../contracts.js").TemplateDay[], root: string }} input
+ *           weekTemplate: import("../contracts.js").TemplateDay[], baseBuild: import("../contracts.js").BaseBuild,
+ *           root: string }} input
  */
-export function renderGymPage({ gym, weeks, weekTemplate, root }) {
+export function renderGymPage({ gym, weeks, weekTemplate, baseBuild, root }) {
   const sessions = Object.entries(gym.sessions)
     .map(([session, details]) => renderSession({ session, details, weekTemplate, root })).join("");
   return `<section><h2>In every session</h2>
       <ul class="rules">${gym.rules.map((rule) => `<li>${escapeHtml(rule)}</li>`).join("")}</ul></section>
     <div class="cards" data-cards="Session">${sessions}</div>
-    <section><h2>Recommended plan</h2>${renderLoads({ gym, weeks })}</section>`;
+    <section><h2>Recommended plan</h2>${renderLoads({ gym, weeks, baseBuild })}</section>`;
 }

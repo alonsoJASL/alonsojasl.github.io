@@ -11,8 +11,9 @@ const pages = load("pages");
 const gym = load("gym");
 const weeks = load("weeks");
 const weekTemplate = load("week_template");
+const baseBuild = load("base_build");
 const pageFile = (page) => new URL(`${page.path}index.html`, site);
-const gymHtml = (changes = {}) => renderGymPage({ gym, weeks, weekTemplate, root: "../", ...changes });
+const gymHtml = (changes = {}) => renderGymPage({ gym, weeks, weekTemplate, baseBuild, root: "../", ...changes });
 
 test("menu: one current page, and links that reach the right page from each page", () => {
   for (const current of pages) {
@@ -55,10 +56,10 @@ test("formatWeeks makes ranges", () => {
   assert.equal(formatWeeks([15]), "15");
 });
 
-test("the gym table has each of weeks 1 to 16 once", () => {
+test("the gym table has the base build, then each of weeks 1 to 16 once", () => {
   const numbers = [...weeksByLoad(weeks).values()].flat().sort((a, b) => a - b);
   assert.deepEqual(numbers, Array.from({ length: 16 }, (_, index) => index + 1));
-  assert.match(gymHtml(), />1–8<[\s\S]*>9–12<[\s\S]*>13–14<[\s\S]*>15<[\s\S]*>16</);
+  assert.match(gymHtml(), />Base build<\/th>\s*<td>3 sets, add load slowly<[\s\S]*>1–8<[\s\S]*>9–12<[\s\S]*>13–14<[\s\S]*>15<[\s\S]*>16</);
 });
 
 test("the gym page has both sessions, with the days of the week template", () => {
@@ -83,10 +84,10 @@ const htmlOf = (page) => readFileSync(pageFile(page), "utf8");
 const hrefs = (page) => [...htmlOf(page).matchAll(/<a [^>]*href="([^"]+)"/g)].map((match) => match[1]);
 const isWebLink = (href) => /^[a-z]+:/.test(href);
 
-test("each web link is https and is in one place", () => {
+test("each web link is https (or webcal for a calendar) and is in one place", () => {
   const links = pages.flatMap(hrefs).filter(isWebLink);
   assert.ok(links.length > 10);
-  for (const link of links) assert.match(link, /^https:\/\//);
+  for (const link of links) assert.match(link, /^https:\/\/|^webcal:\/\/[^"]+\.ics$/);
   assert.equal(new Set(links).size, links.length);
 });
 
@@ -94,6 +95,10 @@ test("each internal link and anchor exists", () => {
   for (const page of pages) {
     for (const href of hrefs(page).filter((value) => !isWebLink(value))) {
       const url = new URL(href, pageFile(page));
+      if (/\.pdf$/.test(url.pathname)) { // a file, not a page
+        assert.ok(existsSync(url), `${href} in ${page.path}`);
+        continue;
+      }
       const target = pages.find(({ path }) =>
         [new URL(path, site).pathname, pageFile({ path }).pathname].includes(url.pathname));
       assert.ok(target, `${href} in ${page.path}`);
@@ -133,6 +138,7 @@ test("mobility: three cards, each with its own id, and the toolkit outside them"
   const cards = [...html.matchAll(/<section id="([\w-]+)" class="panel" data-card="[^"]+"/g)];
   assert.equal(new Set(cards.map((match) => match[1])).size, 3);
   assert.match(html, /data-cards="Routine"[\s\S]*<\/div>\s*<section id="toolkit">/);
+  assert.match(html, /<header class="page-header">[\s\S]*<a href="#toolkit">[\s\S]*<\/header>/);
 });
 
 

@@ -12,6 +12,7 @@
  * @property {string} label  "Mon" to "Sun"
  * @property {DayKind} kind
  * @property {string} [distance]  "5 km" or "26.2 mi"
+ * @property {string} [gym]  session of gym.json, "A" or "B" (base build only)
  * @property {string|null} text  null on a track day: track.json supplies the text
  */
 
@@ -76,7 +77,7 @@
 
 /** @typedef {{ id: string, name: string, focus: string }} Phase  one line of phases.json; the styles have a colour for each id */
 
-/** @typedef {{ phase: string, days: RawDay[] }} BaseBuild  phase is an id of phases.json */
+/** @typedef {{ phase: string, gym: string, days: RawDay[] }} BaseBuild  phase is an id of phases.json; gym is a load of gym.json, for the days with `gym` */
 
 /**
  * pace.json.
@@ -151,3 +152,28 @@
  */
 
 export {};
+
+/**
+ * Input of renderCalendar in ics.js.
+ * @typedef {Object} CalendarInput
+ * @property {string} raceId  "brighton" or "london", for the event UIDs
+ * @property {string} raceName
+ * @property {ScheduleWeek[]} schedule  from buildSchedule
+ * @property {string} planUrl  the plan page on the live site
+ * @property {string} stamp  fixed DTSTAMP, e.g. "20261130T000000Z"
+ */
+
+/**
+ * Input of renderPrintPage in render/print.js.
+ * @typedef {Object} PrintInput
+ * @property {Race} race
+ * @property {ScheduleWeek[]} schedule  from buildSchedule, for this race
+ * @property {TemplateDay[]} weekTemplate
+ * @property {BaseBuild} baseBuild
+ * @property {Object} gym  gym.json
+ * @property {string} mobilityHtml  from mobilityContent
+ * @property {string} generated  ISO date
+ * @property {string} siteUrl  the live site
+ * @property {string} root  path from the HTML file to the site root
+ */
+

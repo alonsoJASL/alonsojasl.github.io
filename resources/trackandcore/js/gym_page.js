@@ -33,10 +33,10 @@ function openSessionFromUrl(cards) {
 
 try {
   await drawMenu(menu);
-  const [gym, weeks, weekTemplate] = await Promise.all(
-    ["gym", "weeks", "week_template"].map((name) => fetchJson(`${root}data/${name}.json`)),
+  const [gym, weeks, weekTemplate, baseBuild] = await Promise.all(
+    ["gym", "weeks", "week_template", "base_build"].map((name) => fetchJson(`${root}data/${name}.json`)),
   );
-  content.innerHTML = renderGymPage({ gym: await withoutMissingImages(gym), weeks, weekTemplate, root });
+  content.innerHTML = renderGymPage({ gym: await withoutMissingImages(gym), weeks, weekTemplate, baseBuild, root });
   const cards = createCards(content.querySelector("[data-cards]"));
   window.addEventListener("hashchange", () => openSessionFromUrl(cards));
   openSessionFromUrl(cards);

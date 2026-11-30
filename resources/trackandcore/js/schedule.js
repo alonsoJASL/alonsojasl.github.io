@@ -88,14 +88,14 @@ function templateDays({ row, weekTemplate, distances, gym, title }) {
   });
 }
 
-/** Days from races.json and base_build.json hold their own distances. */
-function rawDays({ days, title }) {
-  return days.map(({ label, kind, distance, text }) => ({
+/** Days from races.json and base_build.json hold their own distances. A day with `gym` uses the load `load`. */
+function rawDays({ days, title, gym, load }) {
+  return days.map(({ label, kind, distance, gym: session, text }) => ({
     label,
     kind,
     text,
     distance: distance ? readDistance({ text: distance, title: `${title}, ${label}` }) : null,
-    gym: null,
+    gym: session ? resolveGym({ session, load, gym, title: `${title}, ${label}` }) : null,
   }));
 }
 
@@ -124,7 +124,7 @@ function planWeek({ row, race, phases, weekTemplate, distances, gym }) {
       ...shared,
       status: race.status,
       note: race.raceWeekNote,
-      days: rawDays({ days: race.raceWeekDays, title }),
+      days: rawDays({ days: race.raceWeekDays, title, gym, load: null }),
     };
   }
   const line = distances.find((candidate) => candidate.week === row.week);
@@ -154,7 +154,7 @@ export function buildSchedule({ race, phases, weeks, weekTemplate, distances, ba
       type: "base",
       status: "confirmed",
       note: null,
-      days: rawDays({ days: baseBuild.days, title: `base-${index + 1}` }),
+      days: rawDays({ days: baseBuild.days, title: `base-${index + 1}`, gym, load: baseBuild.gym }),
     },
   }));
   const planEntries = weeks.map((row) => ({

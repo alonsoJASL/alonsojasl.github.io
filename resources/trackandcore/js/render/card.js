@@ -5,7 +5,7 @@ import {
   splitDistance, weekTitle, weekdayName,
 } from "./format.js";
 
-const KIND_TAGS = {
+export const KIND_TAGS = {
   rest: "Rest", easy: "Easy", steady: "Steady", track: "Speed", gym: "Strength", strength: "Strength",
   optional: "Optional", long: "Long run", shakeout: "Shakeout", race: "Race",
 };

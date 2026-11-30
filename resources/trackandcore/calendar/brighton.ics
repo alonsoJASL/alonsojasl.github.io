@@ -1,0 +1,997 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Track & Core//Marathon Plan 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:T&C Brighton Marathon 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:brighton-2026-12-01@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:T&C Easy 5 km (3.1 mi) + Strength A
+DESCRIPTION:Base week 1\, Base build.\nEasy run\, effort 5/10. You can hold
+  a conversation.\nStrength A\, Climbing Strength: 3 sets\, add load slowly
+ .\nhttps://alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2026-12-03@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:T&C Speed
+DESCRIPTION:Base week 1\, Base build.\nSpeed session (no track)\nhttps://al
+ onsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2026-12-04@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:T&C Strength B
+DESCRIPTION:Base week 1\, Base build.\nStrength B\, Descending Durability: 
+ 3 sets\, add load slowly.\nhttps://alonsojasl.github.io/resources/trackand
+ core/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2026-12-06@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:T&C Long run 10 km (6.2 mi)
+DESCRIPTION:Base week 1\, Base build.\nLong run\, effort 6/10. Even pace\, 
+ good form.\nhttps://alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2026-12-08@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:T&C Easy 5 km (3.1 mi) + Strength A
+DESCRIPTION:Base week 2\, Base build.\nEasy run\, effort 5/10. You can hold
+  a conversation.\nStrength A\, Climbing Strength: 3 sets\, add load slowly
+ .\nhttps://alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2026-12-10@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:T&C Speed
+DESCRIPTION:Base week 2\, Base build.\nSpeed session (no track)\nhttps://al
+ onsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2026-12-11@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:T&C Strength B
+DESCRIPTION:Base week 2\, Base build.\nStrength B\, Descending Durability: 
+ 3 sets\, add load slowly.\nhttps://alonsojasl.github.io/resources/trackand
+ core/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2026-12-13@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:T&C Long run 10 km (6.2 mi)
+DESCRIPTION:Base week 2\, Base build.\nLong run\, effort 6/10. Even pace\, 
+ good form.\nhttps://alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2026-12-15@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:T&C Easy 3.2 km (2 mi) + Strength A
+DESCRIPTION:Week 1\, Build.\nEasy run\, effort 5/10. You can hold a convers
+ ation.\nStrength A\, Climbing Strength: 3 sets\, add load slowly.\nhttps:/
+ /alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2026-12-16@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:T&C Steady 4.8 km (3 mi)
+DESCRIPTION:Week 1\, Build.\nSteady run\, effort 5–6/10. Comfortable\, at
+  an even pace.\nhttps://alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2026-12-17@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:T&C Speed ≈ 6 km (3.7 mi)
+DESCRIPTION:Week 1\, Build.\nSpeed session (no track)\nhttps://alonsojasl.g
+ ithub.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2026-12-18@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:T&C Strength B
+DESCRIPTION:Week 1\, Build.\nStrength B\, Descending Durability: 3 sets\, a
+ dd load slowly.\nhttps://alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2026-12-20@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:T&C Long run 9.7 km (6 mi)
+DESCRIPTION:Week 1\, Build.\nLong run\, effort 6/10. Keep it easy.\nhttps:/
+ /alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2026-12-22@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:T&C Easy 4 km (2.5 mi) + Strength A
+DESCRIPTION:Week 2\, Build.\nEasy run\, effort 5/10. You can hold a convers
+ ation.\nStrength A\, Climbing Strength: 3 sets\, add load slowly.\nhttps:/
+ /alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2026-12-23@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:T&C Steady 5.6 km (3.5 mi)
+DESCRIPTION:Week 2\, Build.\nSteady run\, effort 5–6/10. Comfortable\, at
+  an even pace.\nhttps://alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2026-12-24@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:T&C Speed ≈ 6 km (3.7 mi)
+DESCRIPTION:Week 2\, Build.\nSpeed session (no track)\nhttps://alonsojasl.g
+ ithub.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2026-12-25@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:T&C Strength B
+DESCRIPTION:Week 2\, Build.\nStrength B\, Descending Durability: 3 sets\, a
+ dd load slowly.\nhttps://alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2026-12-27@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:T&C Long run 12.9 km (8 mi)
+DESCRIPTION:Week 2\, Build.\nLong run\, effort 6/10. Keep it easy.\nhttps:/
+ /alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2026-12-29@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:T&C Easy 4.8 km (3 mi) + Strength A
+DESCRIPTION:Week 3\, Build.\nEasy run\, effort 5/10. You can hold a convers
+ ation.\nStrength A\, Climbing Strength: 3 sets\, add load slowly.\nhttps:/
+ /alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2026-12-30@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:T&C Steady 6.4 km (4 mi)
+DESCRIPTION:Week 3\, Build.\nSteady run\, effort 5–6/10. Comfortable\, at
+  an even pace.\nhttps://alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2026-12-31@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:T&C Speed ≈ 6 km (3.7 mi)
+DESCRIPTION:Week 3\, Build.\nSpeed session (no track)\nhttps://alonsojasl.g
+ ithub.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-01-01@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:T&C Strength B
+DESCRIPTION:Week 3\, Build.\nStrength B\, Descending Durability: 3 sets\, a
+ dd load slowly.\nhttps://alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-01-03@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:T&C Long run 16.1 km (10 mi)
+DESCRIPTION:Week 3\, Build.\nLong run\, effort 6/10. Keep it easy.\nhttps:/
+ /alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-01-05@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:T&C Easy 5.6 km (3.5 mi) + Strength A
+DESCRIPTION:Week 4\, Build.\nEasy run\, effort 5/10. You can hold a convers
+ ation.\nStrength A\, Climbing Strength: 3 sets\, add load slowly.\nhttps:/
+ /alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-01-06@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:T&C Steady 7.2 km (4.5 mi)
+DESCRIPTION:Week 4\, Build.\nSteady run\, effort 5–6/10. Comfortable\, at
+  an even pace.\nhttps://alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-01-07@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:T&C Speed ≈ 6 km (3.7 mi)
+DESCRIPTION:Week 4\, Build.\nSpeed session (provided by T&C coach). Buildin
+ g to a 1 mile time trial.\nhttps://alonsojasl.github.io/resources/trackand
+ core/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-01-08@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:T&C Strength B
+DESCRIPTION:Week 4\, Build.\nStrength B\, Descending Durability: 3 sets\, a
+ dd load slowly.\nhttps://alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-01-10@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:T&C Long run 9.7 km (6 mi)
+DESCRIPTION:Week 4\, Build.\nLong run\, effort 6/10. Keep it easy.\nhttps:/
+ /alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-01-12@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:T&C Easy 6.4 km (4 mi) + Strength A
+DESCRIPTION:Week 5\, Endurance.\nEasy run\, effort 5/10. You can hold a con
+ versation.\nStrength A\, Climbing Strength: 3 sets\, add load slowly.\nhtt
+ ps://alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-01-13@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:T&C Steady 8 km (5 mi)
+DESCRIPTION:Week 5\, Endurance.\nSteady run\, effort 5–6/10. Comfortable\
+ , at an even pace.\nhttps://alonsojasl.github.io/resources/trackandcore/pl
+ an/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-01-14@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:T&C Speed ≈ 7 km (4.3 mi)
+DESCRIPTION:Week 5\, Endurance.\nSpeed session (provided by T&C coach). Bui
+ lding to a 1 mile time trial.\nhttps://alonsojasl.github.io/resources/trac
+ kandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-01-15@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:T&C Strength B
+DESCRIPTION:Week 5\, Endurance.\nStrength B\, Descending Durability: 3 sets
+ \, add load slowly.\nhttps://alonsojasl.github.io/resources/trackandcore/p
+ lan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-01-17@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:T&C Long run 19.3 km (12 mi)
+DESCRIPTION:Week 5\, Endurance.\nLong run\, effort 6/10. Keep it easy.\nhtt
+ ps://alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-01-19@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:T&C Easy 7.2 km (4.5 mi) + Strength A
+DESCRIPTION:Week 6\, Endurance.\nEasy run\, effort 5/10. You can hold a con
+ versation.\nStrength A\, Climbing Strength: 3 sets\, add load slowly.\nhtt
+ ps://alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-01-20@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:T&C Steady 8.9 km (5.5 mi)
+DESCRIPTION:Week 6\, Endurance.\nSteady run\, effort 5–6/10. Comfortable\
+ , at an even pace.\nhttps://alonsojasl.github.io/resources/trackandcore/pl
+ an/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-01-21@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:T&C Speed ≈ 7 km (4.3 mi)
+DESCRIPTION:Week 6\, Endurance.\nSpeed session (provided by T&C coach). Bui
+ lding to a 1 mile time trial.\nhttps://alonsojasl.github.io/resources/trac
+ kandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-01-22@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:T&C Strength B
+DESCRIPTION:Week 6\, Endurance.\nStrength B\, Descending Durability: 3 sets
+ \, add load slowly.\nhttps://alonsojasl.github.io/resources/trackandcore/p
+ lan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-01-24@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:T&C Long run 22.5 km (14 mi)
+DESCRIPTION:Week 6\, Endurance.\nLong run\, effort 6/10. Keep it easy.\nhtt
+ ps://alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-01-26@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:T&C Easy 8 km (5 mi) + Strength A
+DESCRIPTION:Week 7\, Endurance.\nEasy run\, effort 5/10. You can hold a con
+ versation.\nStrength A\, Climbing Strength: 3 sets\, add load slowly.\nhtt
+ ps://alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-01-27@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:T&C Steady 9.7 km (6 mi)
+DESCRIPTION:Week 7\, Endurance.\nSteady run\, effort 5–6/10. Comfortable\
+ , at an even pace.\nhttps://alonsojasl.github.io/resources/trackandcore/pl
+ an/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-01-28@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:T&C Speed ≈ 7 km (4.3 mi)
+DESCRIPTION:Week 7\, Endurance.\nSpeed session (provided by T&C coach). Bui
+ lding to a 1 mile time trial.\nhttps://alonsojasl.github.io/resources/trac
+ kandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-01-29@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:T&C Strength B
+DESCRIPTION:Week 7\, Endurance.\nStrength B\, Descending Durability: 3 sets
+ \, add load slowly.\nhttps://alonsojasl.github.io/resources/trackandcore/p
+ lan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-01-31@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:T&C Long run 25.7 km (16 mi)
+DESCRIPTION:Week 7\, Endurance.\nLong run\, effort 6/10. Keep it easy.\nhtt
+ ps://alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-02-02@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:T&C Easy 8.9 km (5.5 mi) + Strength A
+DESCRIPTION:Week 8\, Endurance.\nEasy run\, effort 5/10. You can hold a con
+ versation.\nStrength A\, Climbing Strength: 3 sets\, add load slowly.\nhtt
+ ps://alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-02-03@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:T&C Steady 10.5 km (6.5 mi)
+DESCRIPTION:Week 8\, Endurance.\nSteady run\, effort 5–6/10. Comfortable\
+ , at an even pace.\nhttps://alonsojasl.github.io/resources/trackandcore/pl
+ an/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-02-04@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:T&C Speed ≈ 7 km (4.3 mi)
+DESCRIPTION:Week 8\, Endurance.\nSpeed session (provided by T&C coach). Bui
+ lding to a 5 km time trial.\nhttps://alonsojasl.github.io/resources/tracka
+ ndcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-02-05@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:T&C Strength B
+DESCRIPTION:Week 8\, Endurance.\nStrength B\, Descending Durability: 3 sets
+ \, add load slowly.\nhttps://alonsojasl.github.io/resources/trackandcore/p
+ lan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-02-07@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:T&C Long run 16.1 km (10 mi)
+DESCRIPTION:Week 8\, Endurance.\nLong run\, effort 6/10. Keep it easy.\nhtt
+ ps://alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-02-09@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:T&C Easy 9.7 km (6 mi) + Strength A
+DESCRIPTION:Week 9\, Peak.\nEasy run\, effort 5/10. You can hold a conversa
+ tion.\nStrength A\, Climbing Strength: 3 sets\, hold the weight.\nhttps://
+ alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-02-10@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:T&C Steady 11.3 km (7 mi)
+DESCRIPTION:Week 9\, Peak.\nSteady run\, effort 5–6/10. Comfortable\, at 
+ an even pace.\nhttps://alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-02-11@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:T&C Speed ≈ 8 km (5 mi)
+DESCRIPTION:Week 9\, Peak.\nSpeed session (provided by T&C coach). Building
+  to a 5 km time trial.\nhttps://alonsojasl.github.io/resources/trackandcor
+ e/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-02-12@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:T&C Strength B
+DESCRIPTION:Week 9\, Peak.\nStrength B\, Descending Durability: 3 sets\, ho
+ ld the weight.\nhttps://alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-02-14@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:T&C Long run 30 km (18.6 mi)
+DESCRIPTION:Week 9\, Peak.\nLong run\, effort 6/10. Keep it easy. Dress reh
+ earsal: race kit\, breakfast and gels.\nhttps://alonsojasl.github.io/resou
+ rces/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-02-16@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:T&C Easy 8 km (5 mi) + Strength A
+DESCRIPTION:Week 10\, Peak.\nEasy run\, effort 5/10. You can hold a convers
+ ation.\nStrength A\, Climbing Strength: 3 sets\, hold the weight.\nhttps:/
+ /alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-02-17@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:T&C Steady 9.7 km (6 mi)
+DESCRIPTION:Week 10\, Peak.\nSteady run\, effort 5–6/10. Comfortable\, at
+  an even pace.\nhttps://alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-02-18@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:T&C Speed ≈ 8 km (5 mi)
+DESCRIPTION:Week 10\, Peak.\nSpeed session (provided by T&C coach). Buildin
+ g to a 5 km time trial.\nhttps://alonsojasl.github.io/resources/trackandco
+ re/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-02-19@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:T&C Strength B
+DESCRIPTION:Week 10\, Peak.\nStrength B\, Descending Durability: 3 sets\, h
+ old the weight.\nhttps://alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-02-21@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:T&C Long run 32 km (19.9 mi)
+DESCRIPTION:Week 10\, Peak.\nLong run\, effort 6/10. Keep it easy. Walk bre
+ aks are fine.\nhttps://alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-02-23@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:T&C Easy 9.7 km (6 mi) + Strength A
+DESCRIPTION:Week 11\, Peak.\nEasy run\, effort 5/10. You can hold a convers
+ ation.\nStrength A\, Climbing Strength: 3 sets\, hold the weight.\nhttps:/
+ /alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-02-24@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:T&C Steady 11.3 km (7 mi)
+DESCRIPTION:Week 11\, Peak.\nSteady run\, effort 5–6/10. Comfortable\, at
+  an even pace.\nhttps://alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-02-25@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:T&C Speed ≈ 8 km (5 mi)
+DESCRIPTION:Week 11\, Peak.\nSpeed session (provided by T&C coach). Buildin
+ g to a 5 km time trial.\nhttps://alonsojasl.github.io/resources/trackandco
+ re/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-02-26@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:T&C Strength B
+DESCRIPTION:Week 11\, Peak.\nStrength B\, Descending Durability: 3 sets\, h
+ old the weight.\nhttps://alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-02-28@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:T&C Long run 35 km (21.7 mi)
+DESCRIPTION:Week 11\, Peak.\nLong run\, effort 6/10. Keep it easy. Longest 
+ run. Slow and steady\, keep fuelling.\nhttps://alonsojasl.github.io/resour
+ ces/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-03-02@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:T&C Easy 10.5 km (6.5 mi) + Strength A
+DESCRIPTION:Week 12\, Peak.\nEasy run\, effort 5/10. You can hold a convers
+ ation.\nStrength A\, Climbing Strength: 3 sets\, hold the weight.\nhttps:/
+ /alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-03-03@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:T&C Steady 12.1 km (7.5 mi)
+DESCRIPTION:Week 12\, Peak.\nSteady run\, effort 5–6/10. Comfortable\, at
+  an even pace.\nhttps://alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-03-04@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:T&C Speed ≈ 8 km (5 mi)
+DESCRIPTION:Week 12\, Peak.\nSpeed session (provided by T&C coach). Buildin
+ g to a 10 km time trial.\nhttps://alonsojasl.github.io/resources/trackandc
+ ore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-03-05@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:T&C Strength B
+DESCRIPTION:Week 12\, Peak.\nStrength B\, Descending Durability: 3 sets\, h
+ old the weight.\nhttps://alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-03-07@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:T&C Long run 20.9 km (13 mi)
+DESCRIPTION:Week 12\, Peak.\nLong run\, effort 6/10. Keep it easy.\nhttps:/
+ /alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-03-09@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:T&C Easy 10.5 km (6.5 mi) + Strength A
+DESCRIPTION:Week 13\, Taper.\nEasy run\, effort 5/10. You can hold a conver
+ sation.\nStrength A\, Climbing Strength: 2 sets.\nhttps://alonsojasl.githu
+ b.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-03-10@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:T&C Steady 12.9 km (8 mi)
+DESCRIPTION:Week 13\, Taper.\nSteady run\, effort 5–6/10. Comfortable\, a
+ t an even pace.\nhttps://alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-03-11@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:T&C Speed ≈ 6 km (3.7 mi)
+DESCRIPTION:Week 13\, Taper.\nSpeed session (provided by T&C coach). Buildi
+ ng to a 10 km time trial.\nhttps://alonsojasl.github.io/resources/trackand
+ core/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-03-12@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:T&C Strength B
+DESCRIPTION:Week 13\, Taper.\nStrength B\, Descending Durability: 2 sets.\n
+ https://alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-03-14@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:T&C Long run 16.1 km (10 mi)
+DESCRIPTION:Week 13\, Taper.\nLong run\, effort 6/10. Keep it easy.\nhttps:
+ //alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-03-16@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:T&C Easy 6.4 km (4 mi) + Strength A
+DESCRIPTION:Week 14\, Taper.\nEasy run\, effort 5/10. You can hold a conver
+ sation.\nStrength A\, Climbing Strength: 2 sets.\nhttps://alonsojasl.githu
+ b.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-03-17@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:T&C Steady 8 km (5 mi)
+DESCRIPTION:Week 14\, Taper.\nSteady run\, effort 5–6/10. Comfortable\, a
+ t an even pace.\nhttps://alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-03-18@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:T&C Speed ≈ 6 km (3.7 mi)
+DESCRIPTION:Week 14\, Taper.\nSpeed session (provided by T&C coach). Buildi
+ ng to a 10 km time trial.\nhttps://alonsojasl.github.io/resources/trackand
+ core/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-03-19@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:T&C Strength B
+DESCRIPTION:Week 14\, Taper.\nStrength B\, Descending Durability: 2 sets.\n
+ https://alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-03-21@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:T&C Long run 12.9 km (8 mi)
+DESCRIPTION:Week 14\, Taper.\nLong run\, effort 6/10. Keep it easy.\nhttps:
+ //alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-03-23@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:T&C Easy 4.8 km (3 mi) + Strength A
+DESCRIPTION:Week 15\, Taper.\nEasy run\, effort 5/10. You can hold a conver
+ sation.\nStrength A\, Climbing Strength: 2 sets\, light.\nhttps://alonsoja
+ sl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-03-24@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:T&C Steady 6.4 km (4 mi)
+DESCRIPTION:Week 15\, Taper.\nSteady run\, effort 5–6/10. Comfortable\, a
+ t an even pace.\nhttps://alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-03-25@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:T&C Speed ≈ 5 km (3.1 mi)
+DESCRIPTION:Week 15\, Taper.\nSpeed session (provided by T&C coach). Buildi
+ ng to a 10 km time trial.\nhttps://alonsojasl.github.io/resources/trackand
+ core/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-03-26@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:T&C Strength B
+DESCRIPTION:Week 15\, Taper.\nStrength B\, Descending Durability: Mobility 
+ only.\nhttps://alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-03-28@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:T&C Long run 9.7 km (6 mi)
+DESCRIPTION:Week 15\, Taper.\nLong run\, effort 6/10. Keep it easy.\nhttps:
+ //alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-04-01@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:T&C Easy 5 km (3.1 mi)
+DESCRIPTION:Week 16\, Race week.\nEasy track session.\nhttps://alonsojasl.g
+ ithub.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-04-03@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:T&C Shakeout 5 km (3.1 mi)
+DESCRIPTION:Week 16\, Race week.\nShakeout run. Easy jog with a few strides
+  at the end.\nhttps://alonsojasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-04-04@trackandcore
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:T&C Race 42.2 km (26.2 mi)
+DESCRIPTION:Week 16\, Race week.\nRace day! Hold back for the first 10 km\,
+  settle into an even effort\, then use what you have left.\nhttps://alonso
+ jasl.github.io/resources/trackandcore/plan/
+URL:https://alonsojasl.github.io/resources/trackandcore/plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

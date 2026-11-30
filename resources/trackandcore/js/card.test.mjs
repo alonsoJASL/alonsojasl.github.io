@@ -49,9 +49,9 @@ test("bib: the focus is before the number", () => {
   assert.match(cardOf("plan-9"), /class="bib-band"[\s\S]*class="focus"[\s\S]*class="headline"/);
 });
 
-test("cards: no time trial, no lunge matrix, no gym label, and a link to Mobility", () => {
+test("cards: no lunge matrix, no gym label, and a link to Mobility", () => {
   for (const { key } of schedule) {
-    assert.doesNotMatch(cardOf(key), /time trial|[Ll]unge|\bGym\b/, key); // "gym" is also a place: only the label is wrong
+    assert.doesNotMatch(cardOf(key), /[Ll]unge|\bGym\b/, key); // "gym" is also a place: only the label is wrong
     assert.match(cardOf(key), /href="\.\.\/mobility\/"/);
   }
   assert.match(cardOf("plan-1"), /href="\.\.\/strength\/#session-a"><b>Strength A</);

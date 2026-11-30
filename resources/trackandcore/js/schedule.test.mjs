@@ -87,11 +87,28 @@ test("a data error names the week", () => {
 
 test("track text follows the calendar, the same for both races", () => {
   for (const { id } of expected) {
-    for (const week of scheduleFor(id)) { // race week too
+    for (const week of scheduleFor(id).filter(({ key }) => key !== "plan-16")) {
       const { date, text } = week.content.days[3];
-      const wanted = date.startsWith("2026-12") ? "Speed session (no track)" : "Speed session (provided by T&C coach)";
+      const coach = "Speed session (provided by T&C coach)";
+      const byMonth = {
+        "2026-12": "Speed session (no track)",
+        "2027-01": `${coach}. Building to a 1 mile time trial.`,
+        "2027-02": `${coach}. Building to a 5 km time trial.`,
+        "2027-03": `${coach}. Building to a 10 km time trial.`,
+        "2027-04": coach,
+      };
+      const wanted = byMonth[date.slice(0, 7)];
       assert.equal(text, wanted, `${id} ${date}`);
     }
+  }
+});
+
+test("race week: Thursday is an easy track session, with no speed", () => {
+  for (const { id } of expected) {
+    const thursday = scheduleFor(id).at(-1).content.days[3];
+    assert.equal(thursday.kind, "easy", id);
+    assert.equal(thursday.text, "Easy track session.", id);
+    assert.doesNotMatch(thursday.text, /[Ss]peed/, id);
   }
 });
 
@@ -158,11 +175,13 @@ test("each day has its own date, and the race is on race day", () => {
   }
 });
 
-test("gym: A on Tuesday and B on Friday, with the load of the week, and none in base and race weeks", () => {
+test("gym: A on Tuesday and B on Friday, with the load of the week, base weeks too, and none in race week", () => {
   for (const week of scheduleFor("london")) {
     const sessions = week.content.days.filter((day) => day.gym).map((day) => `${day.label} ${day.gym.session}`);
-    assert.deepEqual(sessions, week.kind === "base" || week.number === 16 ? [] : ["Tue A", "Fri B"], week.key);
+    assert.deepEqual(sessions, week.key === "plan-16" ? [] : ["Tue A", "Fri B"], week.key);
   }
+  const baseLoads = scheduleFor("brighton")[0].content.days.filter((day) => day.gym).map((day) => day.gym.load);
+  assert.deepEqual(baseLoads, ["3 sets, add load slowly", "3 sets, add load slowly"]);
   const loads = (number) => scheduleFor("london").find((week) => week.key === `plan-${number}`)
     .content.days.filter((day) => day.gym).map((day) => day.gym.load);
   assert.deepEqual(loads(1), ["3 sets, add load slowly", "3 sets, add load slowly"]);
