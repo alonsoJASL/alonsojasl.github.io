@@ -53,9 +53,9 @@ test("deload weeks are 4, 8 and 12", () => {
   assert.deepEqual(weeks.filter((row) => row.type === "deload").map((row) => row.week), [4, 8, 12]);
 });
 
-test("weeks 13 to 15 are 21, 16 and 12 km", () => {
+test("weeks 13 to 15 are 10, 8 and 6 mi", () => {
   const distances = scheduleFor("london").slice(-4, -1).map((week) => findLongRun(week).distance);
-  assert.deepEqual(distances, [21, 16, 12].map((value) => ({ value, unit: "km" })));
+  assert.deepEqual(distances, [10, 8, 6].map((value) => ({ value, unit: "mi" })));
 });
 
 test("weeks 9 to 11 are 30, 32 and 35 km", () => {

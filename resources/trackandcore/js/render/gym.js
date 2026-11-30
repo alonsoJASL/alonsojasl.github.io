@@ -32,6 +32,7 @@ const renderExercise = ({ name, sets, tip }) => `<li class="exercise">
 
 function renderCredit(credit) {
   if (!credit) return '<span class="badge badge-draft">Draft: source to be added</span>';
+  if (!credit.url) return `Source: ${escapeHtml(credit.text)}`;
   return `Source: <a href="${escapeHtml(credit.url)}">${escapeHtml(credit.text)}</a>`;
 }
 

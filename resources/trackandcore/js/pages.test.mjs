@@ -43,6 +43,9 @@ test("gym pictures: none, draft badge or credit, and each credited file exists",
   const credited = withImage({ ...image, credit: { text: "Example", url: "https://example.org/" } });
   assert.match(credited, /Source: <a href="https:\/\/example\.org\/">Example<\/a>/);
   assert.doesNotMatch(credited, /Draft/);
+  const textOnly = withImage({ ...image, credit: { text: "Example" } });
+  assert.match(textOnly, /Source: Example<\/figcaption>/);
+  assert.doesNotMatch(textOnly, /<a |Draft/);
 });
 
 test("formatWeeks makes ranges", () => {

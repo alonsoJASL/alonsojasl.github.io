@@ -79,10 +79,10 @@ test("bib: the week title is first, and the number follows the units", () => {
   assert.match(cardOf("plan-11", "mi"), /<strong>21.7<small> mi<\/small><\/strong>\s*<span>Sunday long run</);
 });
 
-test("days have their session kind, and the draft badge its class", () => {
+test("days have their session kind, and a confirmed week has no draft badge", () => {
   const kinds = [...cardOf("plan-11").matchAll(/class="day kind-(\w+)/g)].map((match) => match[1]);
   assert.deepEqual(kinds, ["rest", "easy", "steady", "track", "gym", "optional", "long"]);
-  assert.match(cardOf("plan-11"), /badge badge-draft">Draft/);
+  assert.doesNotMatch(cardOf("plan-11"), /badge-draft/);
 });
 
 test("chart legend: each phase of the bars, then deload", () => {

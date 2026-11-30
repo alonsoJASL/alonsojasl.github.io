@@ -8,7 +8,7 @@
       {"name": "Calf press", "sets": "3 × 12", "tip": "Full range: deep stretch at the bottom, pause at the top."},
       {"name": "Plank", "sets": "3 × 45 sec", "tip": "Elbows under the shoulders, straight line from head to heels."}
     ],
-    "image": {"file": "session_a.jpeg", "alt": "Session A: pictures of the six exercises in the list above.", "credit": null}},
+    "image": {"file": "session_a.jpg", "alt": "Session A: pictures of the six exercises in the list above.", "credit": {"text": "T&C Captain"}}},
     "B": {"name": "Descending Durability", "focus": "Eccentric quads, posterior chain and posture. 40–50 min.", "exercises": [
       {"name": "Controlled step-downs", "sets": "3 × 6 each leg", "tip": "Lower slowly from a box, tap the heel lightly, knee in line with the toes."},
       {"name": "Leg press", "sets": "3 × 6–8", "tip": "Press through mid-foot, slow on the way down. Do not lock the knees."},
@@ -17,7 +17,7 @@
       {"name": "Back extensions", "sets": "2 × 10", "tip": "Hinge at the hips and lift to a straight line only. Do not over-arch."},
       {"name": "Low rows", "sets": "2 × 10", "tip": "Chest up, elbows back, squeeze the shoulder blades."}
     ],
-    "image": {"file": "session_b.jpeg", "alt": "Session B: pictures of the six exercises in the list above, each with its start and finish position.", "credit": null}}
+    "image": {"file": "session_b.jpeg", "alt": "Session B: pictures of the six exercises in the list above, each with its start and finish position.", "credit": {"text": "T&C Captain"}}}
   },
   "loads": {
     "build": {"A": "3 sets, add load slowly", "B": "3 sets, add load slowly"},

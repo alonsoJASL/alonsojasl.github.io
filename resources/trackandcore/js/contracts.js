@@ -55,8 +55,8 @@
  * @typedef {Object} GymPlan
  * @property {Object<string, { name: string, focus: string,
  *   exercises: { name: string, sets: string, tip: string }[],
- *   image: { file: string, alt: string, credit: { text: string, url: string }|null }|null }>} sessions
- *   image null shows no picture; credit null shows a draft badge next to the image
+ *   image: { file: string, alt: string, credit: { text: string, url?: string }|null }|null }>} sessions
+ *   image null shows no picture; credit null shows a draft badge next to the image; credit without url shows text only
  * @property {Object<string, Object<string, string>>} loads  load name, then session, then text
  * @property {string[]} rules
  */
